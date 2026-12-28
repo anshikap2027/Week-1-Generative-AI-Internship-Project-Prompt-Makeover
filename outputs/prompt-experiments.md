@@ -197,6 +197,60 @@ You are a student relations coordinator. A parent-teacher meeting is scheduled f
 ### Observation
 Compare how effectively both prompts communicate the meeting's purpose and schedule.
 
+
+## Experiment 4 – Parent-Teacher Meeting
+
+### A. Weak Prompt
+
+Write a message for a parents' meeting.
+
+### B. Improved Prompt
+
+**Role:** You are a student relations coordinator at a coaching institute.
+
+**Context:** The institute is organising a parent-teacher meeting on 16 January 2027, from 11 AM to 1 PM. The meeting will focus on students' academic progress, attendance and areas requiring improvement.
+
+**Task:** Invite parents to attend the meeting and explain its importance.
+
+**Format:** Create a professional invitation with a heading, meeting date, timing, purpose and polite closing statement.
+
+### C. Before and After Outputs
+
+**Before – Weak Prompt Output**
+
+NOTICE
+
+All parents are hereby informed that a meeting will be organised at the coaching institute. Parents are requested to attend the meeting and cooperate with the management.
+
+Your presence is highly appreciated.
+
+Regards,  
+Administration Department
+
+**After – Improved Prompt Output**
+
+PARENT-TEACHER MEETING INVITATION
+
+Dear Parents,
+
+We cordially invite you to attend a Parent-Teacher Meeting on 16 January 2027, from 11 AM to 1 PM.
+
+The meeting will provide an opportunity to discuss your child's academic progress, attendance and areas requiring improvement.
+
+Your participation and valuable suggestions are appreciated.
+
+Regards,  
+Student Relations Coordinator
+
+### D. Comparison and Observation
+
+The weak prompt generated a generic invitation without specifying the meeting schedule or its purpose. The improved prompt generated a detailed invitation with the date, time and discussion topics.
+
+**Why is the improved prompt better?**
+
+The improved prompt provides relevant meeting details and defines the target audience, resulting in a more informative and professional invitation.
+
+
 ## Experiment 5 – Class Schedule Change
 
 ### Weak Prompt
