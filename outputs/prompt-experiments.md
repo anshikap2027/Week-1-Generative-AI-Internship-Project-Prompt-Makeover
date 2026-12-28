@@ -262,6 +262,56 @@ You are an academic coordinator. The Physics class on 18 January 2027 has moved 
 ### Observation
 Compare the accuracy and clarity of the timing information.
 
+
+## Experiment 5 – Class Schedule Change
+
+### A. Weak Prompt
+
+Inform students about changed class timing.
+
+### B. Improved Prompt
+
+**Role:** You are an academic coordinator responsible for student announcements.
+
+**Context:** Due to a scheduling adjustment, the regular Physics class on 18 January 2027 will move from 4 PM to 5 PM. The class will take place on the same day.
+
+**Task:** Notify students about the revised class timing.
+
+**Format:** Write a concise announcement with a heading, original timing, revised timing and a polite closing statement. Keep it under 60 words.
+
+### C. Before and After Outputs
+
+**Before – Weak Prompt Output**
+
+NOTICE
+
+All students are hereby informed that the class schedule has been changed. Students are requested to follow the revised timings and contact the concerned department for further information.
+
+Regards,  
+Academic Department
+
+**After – Improved Prompt Output**
+
+NOTICE: REVISED PHYSICS CLASS TIMING
+
+Dear Students,
+
+Please note that the Physics class on 18 January 2027 has been rescheduled from 4 PM to 5 PM. The date remains unchanged.
+
+Kindly take note of the revised timing.
+
+Regards,  
+Academic Coordinator
+
+### D. Comparison and Observation
+
+The weak prompt generated a vague announcement without mentioning the subject, date or revised timing. The improved prompt clearly communicated the schedule change and provided all essential information.
+
+**Why is the improved prompt better?**
+
+The improved prompt specifies the subject, original timing, revised timing and date, resulting in a clear and actionable announcement.
+
+
 ---
 
 ## Overall Observation
