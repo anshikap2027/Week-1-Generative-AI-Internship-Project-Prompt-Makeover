@@ -15,6 +15,57 @@ You are an administrative coordinator at a coaching institute. Some students hav
 ### Observation
 Compare the clarity, tone and completeness of both generated responses.
 
+
+### Actual Weak Prompt Output
+
+# NOTICE
+
+**Subject: Submission of College Fees**
+
+
+
+All students are hereby informed that they are required to submit their pending college fees within the stipulated deadline. Students are advised to complete the payment process on time to avoid any late fees or inconvenience.
+
+
+
+After making the payment, students must keep the fee receipt for future reference.
+
+
+
+For any queries regarding fee submission, students may contact the Accounts Department.
+
+
+
+**By Order**\
+Administration Department\
+[College Name]\
+[Date]
+
+### Actual Improved Prompt Output
+
+**NOTICE**
+
+**Subject: Reminder for Pending Tuition Fee Payment**
+
+Dear Students,
+
+This is a gentle reminder to submit your pending monthly tuition fees on or before **5 January 2027**. Kindly ensure timely payment to avoid any inconvenience.
+
+Thank you for your cooperation and understanding.
+
+**Regards,**\
+Administrative Department\
+[Coaching Centre Name]
+
+### Comparison and Observation
+
+The weak prompt generated a generic and formal college fee notice without a specific deadline. The improved prompt generated a shorter, more relevant reminder with a defined deadline and a friendlier tone.
+
+**Why is the improved prompt better?**
+
+The improved prompt provides specific context, a clear payment deadline and tone instructions, resulting in a more concise and student-friendly notice.
+
+
 ## Experiment 2 – Examination Announcement
 
 ### Weak Prompt
@@ -26,6 +77,51 @@ You are an academic coordinator at a coaching institute. A Mathematics test is s
 ### Observation
 Compare whether the improved prompt communicates the examination details more clearly.
 
+
+### Actual Weak Prompt Output
+
+# NOTICE
+
+Subject: Upcoming Test
+
+All students are hereby informed that an upcoming test will be conducted on [Date] at [Time]. Students are requested to prepare thoroughly and ensure their presence on time.
+
+Kindly contact the concerned teacher for any further information.
+
+Regards,
+Academic Department
+[Coaching Centre Name]
+
+### Actual Improved Prompt Output
+
+# ANNOUNCEMENT
+
+Subject: Upcoming Weekly Mathematics Test
+
+All students are hereby informed that the weekly Mathematics test will be conducted as per the following schedule:
+
+Date: 10 January 2027 (Sunday)
+Time: 10:00 AM – 12:00 PM
+
+Syllabus:
+- Quadratic Equations
+- Sequences and Series
+
+Students are encouraged to revise thoroughly and practise regularly. Give your best effort and approach the test with confidence. Remember, consistent practice is the key to success!
+
+Regards,
+Academic Coordinator
+[Coaching Institute Name]
+
+### Comparison and Observation
+
+The weak prompt generated a generic announcement containing placeholders for the date and time. The improved prompt generated a complete announcement with the actual test schedule, syllabus and motivational closing.
+
+**Why is the improved prompt better?**
+
+The improved prompt provides the test schedule, syllabus and desired communication style, producing a complete and informative announcement instead of a generic notice.
+
+
 ## Experiment 3 – Holiday Announcement
 
 ### Weak Prompt
@@ -36,6 +132,59 @@ You are an administrative assistant at a coaching institute. The centre will rem
 
 ### Observation
 Compare the completeness and clarity of both announcements.
+
+## Experiment 3 – Holiday Announcement
+
+### A. Weak Prompt
+
+Tell students tomorrow is a holiday.
+
+### B. Improved Prompt
+
+**Role:** You are an administrative communication assistant at a coaching institute.
+
+**Context:** The coaching centre will remain closed on 14 January 2027 due to Makar Sankranti. Regular classes will resume on 15 January 2027.
+
+**Task:** Inform students and parents about the holiday and reopening date.
+
+**Format:** Write a short notice with a clear heading, holiday date, reason for closure and reopening date. Use warm and simple language.
+
+### C. Before and After Outputs
+
+**Before – Weak Prompt Output**
+
+NOTICE
+
+All students are hereby informed that tomorrow will be a holiday. No classes will be conducted on that day.
+
+Students are requested to take note of the announcement.
+
+Regards,  
+Administration Department
+
+**After – Improved Prompt Output**
+
+HOLIDAY NOTICE
+
+Dear Students and Parents,
+
+Please note that the coaching centre will remain closed on 14 January 2027 on account of Makar Sankranti.
+
+Regular classes will resume on 15 January 2027.
+
+Wishing everyone a happy and joyful Makar Sankranti!
+
+Regards,  
+Administration Department
+
+### D. Comparison and Observation
+
+The weak prompt generated a generic holiday announcement without specifying the reason or reopening date. The improved prompt generated a more informative and welcoming notice with all the essential details.
+
+**Why is the improved prompt better?**
+
+The improved prompt provides the holiday reason, exact date and reopening information, resulting in a more complete and reader-friendly announcement.
+
 
 ## Experiment 4 – Parent-Teacher Meeting
 
